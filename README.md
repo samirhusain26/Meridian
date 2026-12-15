@@ -2,6 +2,8 @@
 
 A beautiful, interactive timezone coordination tool for teams spread across the globe. Scrub through time, see what everyone's doing at a glance, and plan across timezones without friction.
 
+**Live app:** [meridian.samirhusain.info](https://meridian.samirhusain.info) · **Project page:** [Meridian on samirhusain.info](https://www.samirhusain.info/artifacts/meridian)
+
 ## Getting Started
 
 No build step required. Open directly in any modern browser:
